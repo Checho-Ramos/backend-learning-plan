@@ -7,9 +7,9 @@ func TestGreet(t *testing.T) {
 		name string
 		want string
 	}{
-		{"Sergio", "Hello, Sergio"},
-		{"Fabian", "Hello, Fabian"},
-		{"", "Hello, "},
+		{"Sergio", "Hello, Sergio!"},
+		{"Fabian", "Hello, Fabian!"},
+		{"", "Hello, !"},
 	}
 
 	for _, tt := range tests {
